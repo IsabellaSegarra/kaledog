@@ -9,8 +9,8 @@
 #' @examples
 kaledog_sum <- function(bunches_of_kale, number_of_dog) {
     kaledogs = bunches_of_kale + number_of_dog
-    return(kaledogs)}
-
+    return(kaledogs)
+print(paste("There are", kaledogs))}
 
 
 
